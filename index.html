@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+</head>
+<body>
+
+<h1>User Registration Form</h1>
+
+<form action="/submit" method="post" autocomplete="on">
+
+    <fieldset>
+        <legend>Personal Details</legend>
+
+        <label>Name:</label><br>
+        <input type="text" name="name" placeholder="Enter name" required><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email" placeholder="Enter email" required><br><br>
+
+        <label>Password:</label><br>
+        <input type="password" name="password" required><br><br>
+
+        <label>Age:</label><br>
+        <input type="number" name="age"><br><br>
+
+        <label>Date of Birth:</label><br>
+        <input type="date" name="dob"><br><br>
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+        <legend>Preferences</legend>
+
+        <label>Gender:</label><br>
+        <input type="radio" name="gender" value="male"> Male
+        <input type="radio" name="gender" value="female"> Female<br><br>
+
+        <label>Skills:</label><br>
+        <input type="checkbox" name="skills" value="html"> HTML
+        <input type="checkbox" name="skills" value="css"> CSS
+        <input type="checkbox" name="skills" value="js"> JavaScript<br><br>
+
+        <label>Country:</label><br>
+        <select name="country">
+            <option value="">Select Country</option>
+            <option value="india">India</option>
+            <option value="uae">UAE</option>
+            <option value="usa">USA</option>
+        </select><br><br>
+
+        <label>Message:</label><br>
+        <textarea name="message" rows="4" placeholder="Write something..."></textarea>
+    </fieldset>
+
+    <br>
+
+    <button type="submit">Register</button>
+
+</form>
+
+</body>
+</html>
